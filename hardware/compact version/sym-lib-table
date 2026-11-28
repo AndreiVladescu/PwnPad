@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "pwnpad-compact")(type "KiCad")(uri "${KIPRJMOD}/pwnpad-compact.kicad_sym")(options "")(descr "PwnPad Compact power rails (VIN, 5VREG, POWERIN)"))
+)
